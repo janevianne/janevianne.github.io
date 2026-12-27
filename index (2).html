@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jane vianne lee</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=Instrument+Serif&family=Pinyon+Script&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#6E1423;--cream:#FFF9F0;--green:#8B9A59;--pink:#EEC5D1;--script:'Pinyon Script',cursive;--serif:'Instrument Serif',Georgia,serif;--body:'EB Garamond',Georgia,serif;--mono:'Space Mono',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:#000;font-family:var(--serif)}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px dashed currentColor;outline-offset:4px}
+.page{width:1223px;margin:0 auto;zoom:var(--z,1)}
+.band{width:100%}
+.green{background:var(--green)}.pink{background:var(--pink)}
+h2{font:80px/1.25 var(--script);color:var(--wine);font-weight:400}
+header{height:193px;position:relative}
+.logo{position:absolute;left:66px;top:52px;font:68.8px/1.3 var(--script);color:var(--wine)}
+.stars{position:absolute;left:540px;top:25px;width:126px}
+nav{position:absolute;right:48px;top:80px;display:flex;gap:25.8px;font-size:31px}
+nav a:hover,.list a:hover{color:var(--wine)}
+.about{height:588px;position:relative;scroll-margin-top:0}
+.polaroid{position:absolute;left:100px;top:82px;width:365px}
+.card{position:absolute;left:535px;top:75px;width:625px;height:420px;background:var(--green);color:#fff}
+.card i{position:absolute;left:22px;width:38px;height:38px;border-radius:50%;background:var(--cream)}
+.card .k{position:absolute;left:90px;font:24px var(--mono)}
+.card h1{position:absolute;left:96px;top:55px;font:62.85px/1.25 var(--script);font-weight:400}
+.box{position:absolute;left:85.6px;top:169.7px;width:507px;height:223px;border:2.36px solid var(--cream);font-size:24px;line-height:1.35}
+.box div{padding:14px 24px}.box div+div{border-top:2.36px solid var(--cream)}
+.box small{display:block;font-size:18px;margin-top:4px}
+.work{padding:60px 0 70px;min-height:645px}
+.work h2{padding-left:60px;line-height:1}
+.pick{text-align:center;font-size:36px;margin-top:38px}
+.shelf{width:500px;margin:21px auto 0;padding-top:22px;border-bottom:12px solid var(--wine);display:flex;justify-content:center;gap:8px;align-items:flex-end}
+.book{width:87px;height:329px;border:0;cursor:pointer;color:#fff;font:36px var(--serif);letter-spacing:.05em;transition:transform .3s ease-out;display:flex;align-items:center;justify-content:center;--l:#fff}
+.book span{writing-mode:vertical-rl;white-space:nowrap}
+.book{background:linear-gradient(90deg,var(--c) 3px,var(--l) 3px,var(--l) 6px,var(--c) 6px,var(--c) 81px,var(--l) 81px,var(--l) 84px,var(--c) 84px)}
+.literature{--c:#6E1423}.art{--c:#BC6C83}.activism{--c:#8B9A59}.more{--c:#FFF9F0;--l:#6E1423;color:var(--wine)}
+.book:hover{transform:translateY(-8px)}.book[aria-expanded=true]{transform:translateY(-21.5px)}
+.panel{width:856px;margin:58px auto 0;background:var(--cream);padding:18px 46px 24px;font:18px/1.3 var(--body)}
+.entry{padding:6px 0 16px}.entry+.entry{border-top:1px solid #6e142366}
+.entry h3{font:36px/1.3 var(--serif);color:var(--wine)}
+.sub{font:10px var(--mono);margin-bottom:8px}
+.panel ul{padding-left:27px}
+.writing{height:935px;position:relative;color:#000}
+.writing h2{position:absolute;left:60px;top:40px;color:var(--cream)}
+.paper{position:absolute;left:143px;top:218px;width:937px;height:580px;background:var(--cream)}
+.tape{position:absolute;left:470px;top:160px;width:236px;height:92px;background:#eec5d180;transform:rotate(-7.25deg)}
+.list a,.list p{position:absolute;left:204px;white-space:nowrap}
+.list a{font-size:36px}.list p{font-size:18px}
+.arrow{position:absolute;left:389px;top:288px;color:var(--wine)}
+.click{position:absolute;left:483px;top:308px;font:28px var(--script);color:var(--wine)}
+.soon{position:absolute;width:100%;top:835px;text-align:center;font-size:36px;color:var(--cream)}
+.contact{height:513px;position:relative}
+.contact>h2{position:absolute;left:60px;top:45px}
+.contact .q{position:absolute;left:60px;top:160px;font-size:36px}
+.hello{position:absolute;width:100%;top:242px;text-align:center}
+.hello h2{line-height:1.3}
+.hello a{display:block;width:max-content;margin:0 auto}
+.mail{font-size:50px}.li{font-size:24px;text-decoration:underline}
+.sheet{color:var(--cream);position:relative;padding:78px 120px 40px;font:18px/1.3 var(--body);min-height:100vh}
+.sheet h1{font:36px/1.3 var(--serif);font-weight:400}
+.meta{font:18px var(--serif);margin-bottom:22px}
+.sheet p{margin-bottom:1.3em}
+.sheet p.meta{margin-bottom:22px}
+sup{font-size:.7em;line-height:0}
+.two{display:grid;grid-template-columns:467px 565px;gap:25px}
+.photos img{display:block;width:565px;margin:20px 0 53px}
+.notes p.fn{margin:0}
+.snap{float:right;width:472px;margin:-50px 0 20px}.notes .fn{padding-top:90px}.notes .back{clear:both;display:table}
+.back{display:inline-block;font:40px var(--script);margin:40px 0 0 -54px}
+.back svg{vertical-align:middle}
+.essay{padding:40px 50px}
+.essay h1{font:700 35px/1.2 var(--body);text-align:center;margin-bottom:20px}
+.essay .body{font-size:20px;line-height:28px}.essay .body p{margin-bottom:28px}
+.essay .more-link{font:700 30px var(--body);margin-bottom:45px}.more-link a{text-decoration:underline}
+.work-behind{display:grid;grid-template-columns:367px 370px 1fr;align-items:start}
+.work-behind img{width:100%;display:block}
+.work-behind div{margin-left:26px;text-align:center}.work-behind div p{font-size:28px;white-space:nowrap;margin:14px 0 60px}
+.essay .back,.notes .back{margin-left:0}
+@media (max-width:760px){
+.page{width:100%;zoom:1}
+h2{font-size:52px}
+header{height:auto;padding:20px;text-align:center}
+.logo,.stars,nav{position:static}
+.logo{font-size:48px;display:block}.stars{width:60px}
+nav{justify-content:center;flex-wrap:wrap;gap:18px;font-size:22px}
+.about{height:auto;padding:20px}
+.polaroid,.card{position:static}.polaroid{display:block;width:100%;max-width:340px;margin:0 auto 24px}
+.card{width:100%;height:auto;padding:20px}.card i{display:none}
+.card .k,.card h1,.box{position:static;display:block;width:auto;height:auto}
+.card h1{font-size:44px;margin:4px 0}.box{margin-top:10px;font-size:20px}.box div{padding:12px}
+.card .k{font-size:18px}
+.work{padding:30px 0 40px;min-height:0}.work h2{padding-left:20px}
+.pick{font-size:26px;margin-top:10px}
+.shelf{width:92%;zoom:.8}
+.panel{width:auto;margin:30px 12px 0;padding:14px 18px}
+.writing{height:auto;padding:30px 16px}
+.writing h2,.paper,.tape,.list a,.list p,.soon{position:static}
+.paper,.tape,.arrow,.click{display:none}
+.list{background:var(--cream);padding:8px 20px 24px;margin-top:16px}
+.list a{display:block;white-space:normal;margin-top:20px;font-size:28px}.list p{white-space:normal}
+.soon{margin-top:24px}
+.contact{height:auto;padding:30px 20px 50px}
+.contact>h2,.contact .q,.hello{position:static}.contact .q{font-size:24px}.hello{margin-top:30px}
+.mail{font-size:30px}
+.sheet{padding:30px 22px}.two{display:block}
+.photos img,.snap{float:none;display:block;width:100%;margin:16px 0}.notes .fn{padding-top:10px}.work-behind div p{white-space:normal}
+.back,.notes .back{margin-left:0}
+.essay h1{font-size:26px}.essay .body{font-size:18px}
+.work-behind{grid-template-columns:1fr 1fr}.work-behind div{grid-column:1/-1;margin:0}
+}
+</style>
+</head>
+<body>
+<main id="v-home">
+<div class="band" id="home"><div class="page"><header>
+<a class="logo" href="#home">jane vianne lee</a>
+<img class="stars" src="stars.png" alt="">
+<nav><a href="#home">home</a><a href="#about">about me</a><a href="#work">work</a><a href="#writing">writing</a><a href="#contact">contact</a></nav>
+</header></div></div>
+<div class="band" id="about"><div class="page about">
+<img class="polaroid" src="polaroid.png" alt="Polaroid of Jane, captioned: hi, i’m jane vianne.">
+<div class="card"><i style="top:56px"></i><i style="top:325px"></i>
+<span class="k" style="top:20px">my name is</span>
+<h1>Jane Vianne Lee</h1>
+<span class="k" style="top:136px">i am...</span>
+<div class="box"><div>Stanford University, Class of 2030<br>B.A. Comparative Literature &amp; East Asian Studies</div><div>a student, poet, journalist, artist.<small>talk to me about: model minority myth, feminism in poetry,<br>korean history, literary theory, impressionism</small></div></div>
+</div></div></div>
+<div class="band pink" id="work"><div class="page work">
+<h2>my work</h2><p class="pick">pick a book &amp; scroll!</p>
+<div class="shelf"><button class="book literature" data-book="literature" aria-expanded="false" aria-controls="p-literature"><span>literature</span></button><button class="book art" data-book="art" aria-expanded="false" aria-controls="p-art"><span>art</span></button><button class="book activism" data-book="activism" aria-expanded="false" aria-controls="p-activism"><span>activism</span></button><button class="book more" data-book="more" aria-expanded="false" aria-controls="p-more"><span>&amp; more!</span></button></div>
+<div class="panel" id="p-literature" hidden><section class="entry"><h3>Aster Lit</h3><p class="sub">Editor-in-Chief, June 2024—June 2026</p><ul><li>International student-run 501(c)(3) youth literary magazine, sponsored by the U.S. Department of State's Bureau of Education and Cultural Affairs and the University of Iowa.</li><li>Published international youth writing in two issues a year.</li><li>For each issue: read 200+ submissions, emailed 200+ submitters, built website pages and made Instagram posts for 6,000+ followers.</li></ul></section><section class="entry"><h3>Campus Publications</h3><p class="sub">Stanford, Saratoga High</p><ul><li>Stanford Caesura Journal: Director of Events</li><li>Stanford MINT Fashion &amp; Culture Magazine: Writing &amp; Social Media teams</li><li>Saratoga Soundings Literary &amp; Arts Magazine: Editor-in-Chief</li><li>The Saratoga Falcon Newspaper: News Editor, Lifestyles Editor, Social Media Manager</li></ul></section><section class="entry"><h3>Writing</h3><ul><li>Sewanee Young Writers’ Conference: Summer 2023</li><li>Kenyon Review Young Writers Workshop: Summer 2025</li><li>Adroit Journal Summer Mentorship: Summer 2025, under Jasmine Khaliq</li><li>2x YoungArts Winner in Poetry</li><li>Scholastic Arts &amp; Writing National Silver Medal</li><li>National Council of Teachers of English: First Class Distinction</li><li>Rochester Institute of Technology Humanities &amp; Social Sciences Award; $96,000 scholarship</li></ul></section></div><div class="panel" id="p-art" hidden><section class="entry"><h3>Youth of Suha Suha</h3><p class="sub">President (January 2025—December 2025); Vice President, Social Media Head (August 2022—January 2025)</p><ul><li>Youth-led nonprofit creating free art installations for community organizations.</li><li>Created 20+ installations for animal shelters, high schools, senior centers, Stanford and Stanford Hospital; handled all onboarding.</li><li>Led outreach between students and clients and managed 30+ high school students.</li><li>Directed a Stanford Healthcare installation for Creative Arts &amp; Mindfulness Week.</li><li>Proposed &amp; managed high school initiatives</li></ul></section><section class="entry"><h3>Color Guard</h3><p class="sub">Saratoga High, August 2022—May 2025</p><ul><li>Served as Assistant Captain (June 2024 — May 2025)</li><li>Youngest Varsity team member</li><li>Led 30+ member color guard &amp; 200+ member marching band with drum majors</li><li>Organized workshops &amp; events, ran social media accounts, coordinated competitions</li></ul></section></div><div class="panel" id="p-activism" hidden><section class="entry"><h3>Anti-Racism Task Force</h3><p class="sub">Saratoga High, President</p><ul><li>School task force to empower minorities &amp; focus on microaggressions within the community that harm students</li><li>Held assemblies at middle school, panels featuring minority community members, rallies to address school-wide issues.</li><li>Executive member (August 2023—June 2026)</li><li>Created curriculum for middle school assembly, microaggression presentations within all freshman classes</li></ul></section><section class="entry"><h3>ECHO-Korea</h3><p class="sub">Intern, camp counselor (August 2022—August 2026)</p><ul><li>Summer camp counselor for Korean-American students at Young Korean American Academy</li><li>Helped shape curriculum and mentored younger leaders</li><li>Taught lessons on the model minority myth and stereotypes</li><li>Planned the Korean booth at annual AAPI festivals (150+ attendees)</li><li>Translated museum plaques for the San Francisco Korean-American center</li></ul></section><section class="entry"><h3>Political Intern</h3><p class="sub">2024—2026</p><ul><li>Campaign intern for Margaret Abe-Koga, Santa Clara County Supervisor<ul><li>Called 200+ voters a week and tabled at community events</li><li>Helped run Silicon Valley Korean American Political Alliance fundraiser</li><li>Created social media plan and posts</li></ul></li><li>Intern for Rosa Kim, Fremont Union High Board of Education member<ul><li>Set up &amp; organized multiple fundraisers and community events</li></ul></li></ul></section><section class="entry"><h3>Democracy Matters Club</h3><p class="sub">Saratoga High, Treasurer</p><ul><li>Organized first school-wide mock election</li><li>Held voter-registration events to encourage upperclassmen during voting season</li></ul></section></div><div class="panel" id="p-more" hidden><section class="entry"><h3>Cafe LaTTea</h3><p class="sub">Barista, August 2025—January 2026</p><ul><li>AAPI family-run boba &amp; coffee shop</li><li>Youngest team member; made drinks, managed register, cleaned</li><li>Worked 15-18 hours/week average</li></ul></section><section class="entry"><h3>ENGin</h3><p class="sub">Tutor, November 2022—May 2024</p><ul><li>Met weekly 1-on-1 with Ukrainian students</li><li>Prepared lessons with cultural videos, vocabulary, reading practice; helped with English homework</li></ul></section><section class="entry"><h3>Other activities &amp; awards</h3><ul><li>Republic of Korea Consul General Award</li><li>Korean Consulate Education Center in San Francisco Leadership Award</li><li>National Merit Finalist, AP Scholar with Distinction</li><li>Stanford Asian American Student Association: Publicity Intern</li></ul></section><section class="entry"><h3>Coursework</h3><ul><li>Stanford University<ul><li>Math 21 (Calculus); Poems, Poetry, Worlds; Literature and Belonging; Before the Model Minority</li></ul></li><li>Saratoga High<ul><li>AP: European History, US History, Calculus AB, Chemistry, Art History, Physics 1, Physics 2, US Government, English Literature, Spanish Language and Culture, Statistics</li></ul></li></ul></section><section class="entry"><h3>Skillset</h3><ul><li>Adobe: Illustrator, Photoshop, Indesign</li><li>Figma, Wix, Squarespace, Microsoft Word, Google Sheets</li><li>Point-of-Sale Systems, customer service</li><li>Languages: Native Korean, Conversational Spanish, Elementary Japanese</li></ul></section></div>
+</div></div>
+<div class="band green" id="writing"><div class="page writing">
+<h2>read my writing:</h2>
+<div class="paper"></div><div class="tape"></div>
+<div class="list">
+<a href="#disintegration" style="top:277px">disintegration</a><p style="top:324px">poem | 2024 | youngarts 2025</p>
+<a href="#2000" style="top:398px">2000 &amp; 2013 &amp; 2025</a><p style="top:448px">poem | 2025 | youngarts 2026</p>
+<a href="#essay" style="top:519px">Motherhood and Familial Roles in “Mommy of Death”</a><p style="top:569px">poetry analysis | 2026 | stanford complit 121 final essay</p>
+<a href="https://miffyandmatcha.substack.com/" target="_blank" rel="noopener" style="top:639px;text-decoration:underline">substack</a><p style="top:689px">essays &amp; brain dumps</p>
+</div>
+<svg class="arrow" width="93" height="33" viewBox="0 0 93 33" aria-hidden="true"><path d="M1 12C30 0 74-2 90 30M83 25l7 6 2-9" fill="none" stroke="currentColor"/></svg>
+<span class="click">click me!</span>
+<p class="soon">more to come!</p>
+</div></div>
+<div class="band" id="contact"><div class="page contact">
+<h2>contact me!</h2>
+<p class="q">Want to talk about Kim Hyesoon, art installations, or your latest read?</p>
+<div class="hello"><h2>say hello!</h2><a class="mail" href="mailto:jane8@stanford.edu">jane8@stanford.edu</a><a class="li" href="https://www.linkedin.com/in/jane-vianne-lee-840851258/" target="_blank" rel="noopener">linkedin</a></div>
+</div></div>
+</main>
+
+<main id="v-disintegration" class="band green" hidden><article class="page sheet">
+<h1>disintegration</h1><p class="meta">poem | 2024 | youngarts 2025</p>
+<div class="two"><div><p><em>after Jim Whiteside’s “Clock with Reverse Gears”</em></p><p>In my retelling of the story, I’m ten<br>and eating zucchini, batter-</p><p>dipped thighs scratched by the stiff red cushions<br>strewn across your worn hardwood, chopsticks</p><p>hesitating<br>before shoveling more purple rice—unwanted</p><p>beans, unwanted quinoa—into tightrope<br>lips begging for mercy. Your eyes glide over</p><p>to my spoon, mid-air, and we slurp<br>juicy watermelon before I leave. Before I leave, red</p><p>juice soaks my fingertips, staining. You pass me</p><p>a paper towel silently, your blue veins glowing<br>green, like glass against pale skin. The watermelon</p><p>running down your arms, whirring with the electric<br>fan, we munch rinds down to green—Jae-in ah,</p><p>you scold me. Don’t leave<br>any of the red. &amp; then I’m fourteen, sitting</p><p>on the same hardwood, staring into your room—<br>now, it’s the empty hospital bed. The empty</p><p>oakwood desk. The empty white<br>drawers, empty painted walls. The empty room</p><p>where we now store the watermelons I keep<br>buying—the extra big ones your wife always brought</p><p>home for you, too. We’re transforming<br>your room into an extra study for your first</p><p>grandchild, emptying your closet for blue jeans,<br>blazers, everything you hated. After the watermelons rot,</p><p>then comes your voice, your wrinkling forehead, the wireless<br>phone, your pats on my head when I arrive</p><p>home. Your gummy smile when you hear the news<br>of my good grades. Your calls. I just realized</p><p>Grandpa, I never learned how to say your name.</p></div>
+<div class="photos"><img src="airport.jpg" alt="Jane and another child with their grandfather at an airport"><img src="overlook.jpg" alt="Two children with their grandfather at a seaside overlook"></div></div>
+<a class="back" href="#home"><svg width="48" height="15" viewBox="0 0 48 15" aria-hidden="true"><path d="M48 7.5H1M8 1 1 7.5 8 14" fill="none" stroke="currentColor"/></svg> go back</a>
+</article></main>
+
+<main id="v-2000" class="band green" hidden><article class="page sheet notes">
+<h1>2000 &amp; 2013 &amp; 2025</h1><p class="meta">poem | 2025 | youngarts 2026</p>
+<p>dear mom / do you remember / 2013? i remember / you spun 한글<sup>1</sup> into 영어,<sup>2</sup> week / after week. how else would could we / read together, perched / on the library’s coffee-stained sofas, pictures / stacked beside us? i leaned / against you, i remember listening / to your intricate korean retelling / of the berenstain bears / or olivia the pig until the library announced / it was thirty minutes away / from closing.</p><p>dear mom / did that remind you of 2000? i must have / asked you / a thousand times / what it meant to be / a 번역자,<sup>3</sup> before / i sprouted in your stomach, ready / to digest your two-tongued stories, english eclipsing / hangul until i couldn’t read / korean books / anymore.</p><p>what is it like / to dilute korean / before feeding me english / every day?</p><p>dear mom / do the late nights spent glowing / under the kitchen table’s light / remind you of 2013? dad is / already asleep on the couch. i’m annotating / viet thanh nguyen. you’re reading / a korean e-book / from the publishing company you worked for. when i ask you / which korean tradition / han kang is referencing, does it / remind you of when i was five? of the coffee-stained sofas, the library’s / soft yellow lights?</p><p>what is it like / to know we’ll never read another book together / in the same language?</p><p>dear mom / please keep reading with me. please / keep turning pages until the moon / brightens the table &amp; you tell me / to brush my teeth. please never stop / reading because i am so scared / i will lose / two things i love / when you do. please / read me that one picture book / about the playground again. i don’t remember / the title, only that i was eleven &amp; cried / to avoid growing up.</p><p>dear mom / 무서워.<sup>4</sup> how / do i stop forgetting the language that is / peeling itself from my tongue? make it stop dissolving. who / will i be when i swallow the final 한 입<sup>5</sup> whole?</p><p>dear mom / i translated my first poem / last night. i gathered each line into your shadow, hoping / you’d be proud of me even though i had to google every korean reference i wrote in this poem. / 엄마, 나도 번역자가 될수 있을까?<sup>6</sup></p><p>엄마, 이 시를 읽어줄수있어?</p><p>mom, can you read this poem to me?</p>
+<img class="snap" src="mom.jpg" alt="Jane as a child taking a selfie with family">
+<p class="fn"><strong>Footnotes</strong><br>1 Korean (hangeul)<br>2 English<br>3 translator<br>4 I’m scared.<br>5 one bite<br>6 Mom, do you think I can become a translator too?</p>
+<a class="back" href="#writing"><svg width="48" height="15" viewBox="0 0 48 15" aria-hidden="true"><path d="M48 7.5H1M8 1 1 7.5 8 14" fill="none" stroke="currentColor"/></svg> go back</a>
+</article></main>
+
+<main id="v-essay" class="band green" hidden><article class="page sheet essay">
+<h1>Motherhood and Familial Roles in Kim Hyesoon’s “Mommy of Death”</h1>
+<div class="body"><p>In an analysis of Kim Hyesoon’s anthology Autobiography of Death, Cornell professor Ivanna Sang Een Yi introduces Kim Hyesoon as “one of the most significant and inventive Korean poets since the 20th century,” highlighting that Kim was one of the “only female poets acknowledged in the predominantly male literary circles of the 1980s” (Yi 66). In reading Kim’s poetry, it is impossible to ignore the context of being a female writer, particularly the “deeply patriarchal literary culture she emerged from in South Korea, which prompted her to focus on the liminal and marginalized” (Storey 264). Her anthology intertwines this feminist subtext with Korean shamanistic and cultural beliefs of death. The collection consists of 49 poems, “each one representing a day in the forty-nine days the spirit wanders the earth before being admitted to the cycle of reincarnation, according to Korean tradition…The forty-nine poems/days are not placed in chronological order but visit and memorialize deaths from various points in history in a nonlinear fashion” (Yoon 275). The anthology is also inspired by the 2014 sinking of the MV Sewol, which resulted in the deaths of 304 people, including 250 students (Yoon 275). “죽음의 엄마,” or “Mommy of Death,” is the twenty-sixth poem in the collection and centers around a mother-daughter relationship as the mother passes away. Through the grotesque imagery of the speaker’s dying mother and parallelism with the collective “you,” Kim argues that death causes a reversal of familial roles, particularly portraying motherhood as a role that transcends family into collective mourning.</p><p>Kim questions the role of motherhood, particularly when the caretaker becomes the cared for, through grotesque imagery of the mother’s decaying body. The first mention of body is “엄마의 가슴 한구석,” where a “까맣고 작은 점 하나가 고개를 [든다]” (Kim line 2). Kim specifically selects the heart, forcing the reader to reflect on the idea of something taking over one’s heart. The heart seems to represent the speaker’s mother’s ability to love or connect with others; a black entity beginning to take over the heart implies that the mother is starting to lose her ability to do so. The speaker also does not name a specific illness, perhaps implying that she does not want to face the actual diagnosis and would rather think of her mother’s death as something less scientific. The speaker next mentions a body part when she personifies her mother’s iris as a mother itself: “엄마의 홍채가 땅속에서 부화하고 거기서 태어난 홍채들이 땅속의 별처럼 떠다니는 것” (Kim line 7). The mother’s iris is personified as a mother, birthing more irises, suggesting that each of the mother’s body parts are, by extension, mothers. In “‘Female Poet’ as Revolutionary Grotesque,” Ruth Williams describes this phenomenon as a “gruesome line of factory,” arguing that Kim questions why “women reach their greatest potential through motherhood” (Williams 408). By referring to all the mother’s body parts as mothers, Kim challenges the idea of mothers being defined solely by their responsibilities and, consequently, lacking any characteristic beyond being a mother. Before the other irises are born, the mother iris is buried within the ground, drawing parallels between the speaker’s mother and her iris by using a kind of synecdoche. The iris stands in for the mother’s body, foreshadowing the speaker’s mother’s death and burial. Simultaneously, the speaker juxtaposes the ideas of underground and sky by comparing the offspring irises to stars, perhaps suggesting that her mother exists beyond the earth. This reversal of space is paralleled later when the speaker laments, “날아봤자 무덤 속인 그곳,” creating an image of flying beneath the ground inside of a grave (Kim line 16). The line questions whether the mother is no longer corporeal and is flying above earth, or whether she exists solely inside her grave.</p></div>
+<p class="more-link">read more <a href="https://docs.google.com/document/d/15LlWDwP0i5qQWVtphcFe1ct23Qm9XXK9Qea5xYgeo2A/edit?usp=sharing" target="_blank" rel="noopener">here</a></p>
+<div class="work-behind"><img src="notes-dump.jpg" alt="Handwritten brain dump for the essay"><img src="notes-outline.jpg" alt="Handwritten essay outline"><div><p>some of the work behind this essay!</p><img src="annotations.jpg" alt="Annotated printout of the poem with pens"></div></div>
+<a class="back" href="#home"><svg width="48" height="15" viewBox="0 0 48 15" aria-hidden="true"><path d="M48 7.5H1M8 1 1 7.5 8 14" fill="none" stroke="currentColor"/></svg> go back</a>
+</article></main>
+
+<script>
+(function(){
+var views=['disintegration','2000','essay'];
+function fit(){var w=document.documentElement.clientWidth;document.documentElement.style.setProperty('--z',Math.min(1,w/1223));}
+function show(id){
+  var view=views.indexOf(id)>-1?id:'home';
+  ['home'].concat(views).forEach(function(v){document.getElementById('v-'+v).hidden=v!==view;});
+  var t=view==='home'&&id&&id!=='home'?document.getElementById(id):null;
+  if(t)t.scrollIntoView();else window.scrollTo({top:0,behavior:'instant'});
+}
+document.addEventListener('click',function(e){
+  var a=e.target.closest('a[href^="#"]');
+  if(a){e.preventDefault();var id=a.getAttribute('href').slice(1);try{history.pushState(null,'','#'+id);}catch(x){}show(id);return;}
+  var b=e.target.closest('.book');
+  if(b){var open=b.getAttribute('aria-expanded')!=='true';
+    document.querySelectorAll('.book').forEach(function(o){var on=o===b&&open;o.setAttribute('aria-expanded',on);document.getElementById('p-'+o.dataset.book).hidden=!on;});}
+});
+window.addEventListener('popstate',function(){show(location.hash.slice(1));});
+window.addEventListener('resize',fit);
+fit();show(location.hash.slice(1));
+})();
+</script>
+</body>
+</html>
